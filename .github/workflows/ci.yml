@@ -18,7 +18,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Install dependencies
+      - name: Install locked Windows release dependencies
+        if: matrix.python-version == '3.11'
+        run: python -m pip install -r requirements-release.txt
+      - name: Install development dependencies
+        if: matrix.python-version != '3.11'
         run: python -m pip install -r requirements-dev.txt
       - name: Compile
         run: python -m compileall -q .
