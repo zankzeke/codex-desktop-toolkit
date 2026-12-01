@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.2 - 2026-12-01
+
 - Added a proxy launch button and a Windows desktop shortcut for Antigravity Desktop. The launch sets HTTP proxy variables for the app and preserves local sign-in callbacks. The PowerShell `agy` hook is still available in the same tab.
 
 ## 0.5.1 - 2026-10-08
